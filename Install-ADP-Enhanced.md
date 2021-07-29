@@ -2,7 +2,7 @@
 
 To add **ADP Enhanced** to your web browser, follow the instructions:
 1. Install the extension **[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)** on your browser.
-2. Go to the **[ADP Enhanced script](https://github.com/m4jr0/adp-enhanced/raw/release/src/adp_enhanced.user.js)**.
+2. Go to the **[ADP Enhanced script](https://raw.githubusercontent.com/m4jr0/adp-enhanced/release/src/adp_enhanced.user.js)** page.
 3. Click on the **Install** button.
 4. This is it! Go to the **[ADP's activity page](https://hr-services.fr.adp.com/gtaweb/gtapro/index.php)** and start using **ADP Enhanced**!
 
