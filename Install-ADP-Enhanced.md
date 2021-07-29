@@ -5,3 +5,5 @@ To add **ADP Enhanced** to your web browser, follow the instructions:
 2. Go to the **[ADP Enhanced script](https://github.com/m4jr0/adp-enhanced/raw/release/src/adp_enhanced.user.js)**.
 3. Click on the **Install** button.
 4. This is it! Go to the **[ADP's activity page](https://hr-services.fr.adp.com/gtaweb/gtapro/index.php)** and start using **ADP Enhanced**!
+
+You can also check how to update **ADP Enhanced** [here](https://github.com/m4jr0/adp-enhanced/wiki/Update-ADP-Enhanced).
