@@ -1,4 +1,4 @@
-**Note:** the following steps were done with **[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)**. However, these should be relatively similar with other userscript managers, like **[Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)**.
+**Note:** the following steps were done with a **Chromium-based web browser** (Google Chrome, Opera, Microsoft Edge, etc.) and **[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)**. However, these should be relatively similar with other userscript managers, like **[Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)** (on Mozilla Firefox).
 
 To add **ADP Enhanced** to your web browser, follow the instructions:
 1. Install the extension **[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)** on your browser.
