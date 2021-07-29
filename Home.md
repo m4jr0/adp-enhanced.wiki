@@ -1,1 +1,1 @@
-Welcome to the **ADP Enhanced!** wiki!
+Welcome to the **ADP Enhanced** wiki!
